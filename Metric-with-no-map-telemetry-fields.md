@@ -59,4 +59,4 @@ In `menu_en.lang`:
     }
 ~~~
 
-6.
+6. We will now implement the abstract `getUnstructuredMetric` method. The method `createTelemetryFieldToValue()` allows us to assign telemetry field and value to `telemetryFieldToValue`. The method `getUnstructuredMetric(String, Map)` will generate a object that snowplow tracker will send to the server. If the  
