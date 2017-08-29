@@ -39,4 +39,10 @@ In `menu_en.lang`:
 ~~~
 
 
-3. 
+3. The metric needs a register schema to let the server recognize it. You should upload the schema file to the [repository](). You can find the tutorial of uploading files in: In this tutorial, the schema is: 
+
+~~~ java 
+    public static final String SCHEMA_TELEMETRY_API = "iglu:org.terasology/telemetryApiTest/jsonschema/1-0-0";
+~~~
+
+4. All the field that you want to be 
