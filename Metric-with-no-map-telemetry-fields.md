@@ -45,11 +45,18 @@ In `menu_en.lang`:
     public static final String SCHEMA_TELEMETRY_API = "iglu:org.terasology/telemetryApiTest/jsonschema/1-0-0";
 ~~~
 
-4. All the field that you want to track should be annotated with `@TelemetryField`. The type of field is recommended to be String, Float, Integer. In this tutorial, we have one field `testField`:
+4. All the fields that you want to track should be annotated with `@TelemetryField`. The type of field is recommended to be String, Float, Integer. In this tutorial, we have one field `testField`:
 
 ~~~ java
     @TelemetryField
     private String testField;
 ~~~
 
-5. 
+5. The `constructor` is recommended to have no parameter or only one parameter `Context`. Then this Metric instance will be initialized automatically in `Metrics.class`. Otherwise you need to initialize it and add the instance to `Metrics.class`. Here we will assign to the telemetry field in `constructor`. 
+~~~ java
+  public TelemetryApiTestMetric() {
+        testField = "for test";
+    }
+~~~
+
+6.
