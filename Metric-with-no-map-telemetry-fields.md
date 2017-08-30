@@ -1,6 +1,6 @@
 Introduction
 ------------
-In this page, we will talk about how to develop a metric in a module.
+In this page, we will talk about how to develop a metric in a module. **This metric contains several telemetry fields but the field is not a map type. (`isOneMapMetric = false`, we will talk about it after) **
 
 1.Set up module
 ---------------
