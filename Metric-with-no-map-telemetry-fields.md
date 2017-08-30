@@ -55,8 +55,27 @@ In `menu_en.lang`:
 5. The `constructor` is recommended to have no parameter or only one parameter `Context`. Then this Metric instance will be initialized automatically in `Metrics.class`. Otherwise you need to initialize it and add the instance to `Metrics.class`. Here we will assign to the telemetry field in `constructor`. 
 ~~~ java
   public TelemetryApiTestMetric() {
+        this.context = context;
         testField = "for test";
+        sayHello = "say hello";
     }
 ~~~
 
-6. We will now implement the abstract `getUnstructuredMetric` method. The method `createTelemetryFieldToValue()` allows us to assign telemetry field and value to `telemetryFieldToValue`. The method `getUnstructuredMetric(String, Map)` will generate a object that snowplow tracker will send to the server. If the  
+6. We will now implement the abstract `getUnstructuredMetric` method. 
+     - The method `createTelemetryFieldToValue()` allows us to assign telemetry field as well as its value to `Map telemetryFieldToValue`. 
+     - The `filterMetricMap(TelemetryConfiguration)` method returns a map covered the fields that the user doesn't want to send with String "Disabled Field".
+     - The method `getUnstructuredMetric(String, Map)` will generate a object that snowplow tracker will send to the server.
+
+~~~ java
+    public Optional<Unstructured> getUnstructuredMetric() {
+        createTelemetryFieldToValue();
+        TelemetryConfiguration telemetryConfiguration = context.get(TelemetryConfiguration.class);
+        Map<String, Object> filteredMap = filterMetricMap(telemetryConfiguration);
+        return getUnstructuredMetric(SCHEMA_TELEMETRY_API, filteredMap);
+    }
+~~~
+ 
+Voilà! You have created a new metric. The new metric will be instantiated automatically. Go to `Metric Menu` and you will find the new metric. 
+
+
+7. 
