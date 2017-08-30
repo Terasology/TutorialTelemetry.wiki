@@ -54,7 +54,7 @@ In `menu_en.lang`:
 
 5. The `constructor` is recommended to have no parameter or only one parameter `Context`. Then this Metric instance will be initialized automatically in `Metrics.class`. Otherwise you need to initialize it and add the instance to `Metrics.class`. Here we will assign to the telemetry field in `constructor`. 
 ~~~ java
-  public TelemetryApiTestMetric() {
+  public TelemetryApiTestMetric(Context context) {
         this.context = context;
         testField = "for test";
         sayHello = "say hello";
