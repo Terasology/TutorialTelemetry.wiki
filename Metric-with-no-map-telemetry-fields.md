@@ -77,5 +77,6 @@ In `menu_en.lang`:
  
 Voilà! You have created a new metric. The new metric will be instantiated automatically. Go to `Metric Menu` and you will find the new metric. 
 
+![](https://github.com/GabrielXia/TelemetryApiTest/blob/master/img/testAPI.png)
 
-7. 
+
