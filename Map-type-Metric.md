@@ -45,7 +45,7 @@ In `menu_en.lang`:
 3. The metric needs a register schema to let the server recognize it. You should upload the schema file to the server. You can find the tutorial of uploading files in:[upload schema](https://github.com/GabrielXia/TelemetryApiTest/wiki/Upload-schema). In this tutorial, let's set:
 
 ~~~ java 
-    public static final String SCHEMA_API_TEST_MAP = "iglu:org.terasology/telemetryApiTest/jsonschema/1-0-0";
+    public static final String SCHEMA_API_TEST_MAP = "iglu:org.terasology/apiTestMap/jsonschema/1-0-0";
 ~~~
 
 4. In the "map type" metric, the real telemetry field is `telemetryFieldToValue` map. However, we can add a "no use" telemetry field just for documentation.
