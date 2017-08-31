@@ -1,6 +1,6 @@
 Introduction
 ------------
-In this page, we will talk about how to develop a map telemetry field metric in a module. **The metric contains one map type telemetry field (`isOneMapMetric = true`, we will talk about it after)**
+In the [previous page](https://github.com/GabrielXia/TelemetryApiTest/wiki/No-map-type-Metric), we have talked about a non map type metric. In this page, we will develop a map telemetry field metric in a module. **The metric contains one map type telemetry field (`isOneMapMetric = true`, we will talk about it after)**
 
 1.Set up module
 ---------------
