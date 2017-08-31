@@ -48,3 +48,5 @@ public class TelemetryApiTestSystem extends BaseComponentSystem {
 ~~~ 
 You can also find metrics in the server http://utility.terasology.org:5601
 
+![](https://github.com/GabrielXia/TelemetryApiTest/blob/master/img/kibana1.png)
+![](https://github.com/GabrielXia/TelemetryApiTest/blob/master/img/kibana2.png)
