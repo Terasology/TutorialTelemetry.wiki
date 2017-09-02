@@ -9,11 +9,11 @@ In tutorials [Map type Metric](https://github.com/GabrielXia/TelemetryApiTest/wi
 For the non map type metric such as `TelemetryApiMetric`, you could add field name to the properties. the file could be like:
 ~~~
 {
-  "$schema": "/schemas/org.terasology/telemetryApiTest/jsonschema/1-0-0#",
+  "$schema": "/schemas/org.terasology/nonMap/jsonschema/1-0-0#",
   "description": "A metric used to test the telemetry api",
   "self": {
     "vendor": "org.terasology",
-    "name": "telemetryApiTest",
+    "name": "nonMap",
     "format": "jsonschema",
     "version": "1-0-0"
   },
@@ -33,11 +33,11 @@ For the non map type metric such as `TelemetryApiMetric`, you could add field na
 For the map type metric such as `ApiTestMapMetric`, the file could be like:
 ~~~
 {
-  "$schema": "/schemas/org.terasology/apiTestMap/jsonschema/1-0-0#",
+  "$schema": "/schemas/org.terasology/map/jsonschema/1-0-0#",
   "description": "A metric used to test the telemetry api",
   "self": {
     "vendor": "org.terasology",
-    "name": "apiTestMap",
+    "name": "map",
     "format": "jsonschema",
     "version": "1-0-0"
   },
