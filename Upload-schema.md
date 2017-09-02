@@ -57,4 +57,4 @@ You can upload the file to [telemetry repository](https://github.com/GabrielXia/
 
 If you are holding your own telemetry server, you can upload the schema file to path `docker/iglu/iglu-terasology/schemas/org.terasology`. **Note** iglu is strict on the path, please upload the file on the right path.
 
-[Next: Send the metric](Track Metric)
+[Next: Send the metric](Track-Metric)
