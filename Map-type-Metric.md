@@ -1,6 +1,6 @@
 Introduction
 ------------
-In the [previous page](https://github.com/GabrielXia/TelemetryApiTest/wiki/No-map-type-Metric), we have talked about a non map type metric. In this page, we will develop a map telemetry field metric in a module. **The metric contains one map type telemetry field (`isOneMapMetric = true`, we will talk about it after)**
+In the [non map metric](Non-map-type-Metric), we have talked about a non map type metric. In this page, we will develop a map telemetry field metric in a module. **The metric contains one map type telemetry field (`isOneMapMetric = true`, we will talk about it after)**
 
 1.Set up module
 ---------------
@@ -25,8 +25,7 @@ Some now annotation is like:
 In `menu.lang`:
 
 ~~~
-{
-    "non-map-metric": "non-map-metric",
+{    
     "map-metric": "map-metric"
 }
 ~~~
@@ -35,8 +34,7 @@ In `menu_en.lang`:
 
 ~~~
 {
-    "map-metric": "Map metric",
-    "non-map-metric": "Non map metric"
+    "map-metric": "Map metric"
 }
 ~~~
 
