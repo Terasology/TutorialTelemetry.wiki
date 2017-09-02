@@ -79,4 +79,4 @@ Voilà! You have created a new metric. The new metric will be instantiated autom
 
 ![](https://github.com/GabrielXia/TelemetryApiTest/blob/master/img/testAPI.png)
 
-[Next: Send the metric](Track-Metric)
+[Next: Upload schema](Upload-schema)
