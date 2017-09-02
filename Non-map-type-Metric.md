@@ -34,7 +34,6 @@ In `menu_en.lang`:
 
 ~~~
 {
-    "map-metric": "Map metric",
     "non-map-metric": "Non map metric"
 }
 ~~~
