@@ -1,4 +1,4 @@
-Welcome to the TelemetryApiTest wiki! This is a tutorial module to use telemetry in [Terasology](https://github.com/MovingBlocks/Terasology).
+Welcome to the TutorialTelemetry wiki! This is a tutorial module to use telemetry in [Terasology](https://github.com/MovingBlocks/Terasology).
 
 The main Terasology wiki can be found at https://github.com/MovingBlocks/Terasology/wiki as well as https://oniatus.github.io/
 
@@ -15,3 +15,12 @@ When developing telemetry, we pay great attention to information security:
 - We try our best to avoid sending user's sensitive information such ip address, name, etc. 
 - Users are well informed about the telemetry system
 - Users can see all the metrics in the `metrics menu` and turn on/off the telemetry. Users can even choose which fields they want to send
+
+Tutorial
+--------
+Here is the tutorials for using telemetry:
+1. [Map type Metric](../Map-type-Metric)
+2. [Non map type Metric](../Non-map-type-Metric)
+3. [Track Metric](../Track-Metric)
+4. [Upload schema](../Upload-schema)
+
