@@ -19,8 +19,8 @@ When developing telemetry, we pay great attention to information security:
 Tutorial
 --------
 Here is the tutorials for using telemetry:
-1. [Map type Metric](../Map-type-Metric)
-2. [Non map type Metric](../Non-map-type-Metric)
-3. [Track Metric](../Track-Metric)
-4. [Upload schema](../Upload-schema)
+1. [Map type Metric](https://github.com/Terasology/TutorialTelemetry/wiki/Map-type-Metric)
+2. [Non map type Metric](https://github.com/Terasology/TutorialTelemetry/wiki/Non-map-type-Metric)
+3. [Track Metric](https://github.com/Terasology/TutorialTelemetry/wiki/Track-Metric)
+4. [Upload schema](https://github.com/Terasology/TutorialTelemetry/wiki/Upload-schema)
 
