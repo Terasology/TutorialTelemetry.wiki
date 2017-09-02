@@ -11,7 +11,7 @@ The `fetchMetricAndSend` method in `TelemetryUtils` could be used in modules. We
 1. Create a new [ComponentSystem](https://github.com/MovingBlocks/Terasology/wiki/Entity-System-Architecture#systems)
 ~~~ java
 @RegisterSystem
-public class TelemetryApiTestSystem extends BaseComponentSystem {
+public class TutorialTelemetrySystem extends BaseComponentSystem {
 }
 ~~~
 
@@ -35,8 +35,8 @@ public class TelemetryApiTestSystem extends BaseComponentSystem {
     @Override
     public void postBegin() {
         if (telemetryConfiguration.isTelemetryEnabled()) {
-            TelemetryUtils.fetchMetricAndSend(context, TelemetryApiTestMetric.class, trackerNamespace);
-            TelemetryUtils.fetchMetricAndSend(context, ApiTestMapMetric.class, trackerNamespace);
+            TelemetryUtils.fetchMetricAndSend(context, NonMapMetric.class, trackerNamespace);
+            TelemetryUtils.fetchMetricAndSend(context, MapMetric.class, trackerNamespace);
         }
     }
 ~~~
