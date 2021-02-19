@@ -7,7 +7,7 @@ You can find more information about the telemetry server at https://github.com/G
 Overview
 --------
 
-Telemetry system in Terasology tracks metrics and sends them to [telemetry server](https://github.com/GabrielXia/telemetry). This system could help developers gather useful information and so improve the game. Now the server can be visited on http://telemetry.terasology.com
+Telemetry system in Terasology tracks metrics and sends them to [telemetry server](https://github.com/GabrielXia/telemetry). This system could help developers gather useful information and so improve the game. Now the server can be visited on https://telemetry.terasology.com
 
 The metrics existed now include system metric and gameplay metric. You can find engine metrics under [org.terasology.telemetry.metrics](https://github.com/MovingBlocks/Terasology/tree/develop/engine/src/main/java/org/terasology/telemetry/metrics) package 
 
